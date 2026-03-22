@@ -48,19 +48,6 @@ The content is synthesized from established RevOps maturity frameworks (Forreste
 - Playfair Display + DM Sans typography
 - GitHub Pages deployment
 
-## Part of the RevOps Portfolio
-
-This is project 5 of 6 in a RevOps portfolio demonstrating hands-on operational competency:
-
-| # | Project | Competency | Status |
-|---|---------|-----------|--------|
-| 1 | [Pipeline Intelligence Dashboard](https://antmend.github.io/pipeline-dashboard) | Data Visualization | ✅ Live |
-| 2 | [CRM Data Quality Auditor](https://github.com/AntMend/crm-auditor) | Data Operations | ✅ Live |
-| 3 | [RevCast](https://antmend.github.io/revcast) | Financial Modeling | ✅ Live |
-| 4 | [Lead Scoring Engine](https://antmend.github.io/lead-scoring) | Process Automation | ✅ Live |
-| 5 | **RevOps Maturity Assessment** | Strategic Analysis | ✅ Live |
-| 6 | GTM Systems Teardown | Systems Architecture | ⬜ Next |
-
 ## Local Development
 
 ```bash
